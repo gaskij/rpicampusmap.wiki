@@ -1,104 +1,110 @@
 Please refer to this guide while contributing to the project, in order to maintain a consistent and manageable codebase. Much of this guide will be similar to the Google JavaScript Style Guide, with slight differences. Adhering to these guidelines will also speed up the Pull Request process, as it will allow code reviewers to focus on code logic and accuracy instead of convention and style. Thank you!
 
 ## Table of Contents 
-1. [**Introduction**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#introduction) \
-a. Terminology notes \
-b. Guide notes
-2. **Source file basics** \
-a. File name
-3. **Source file structure** \
-a. License or copyright information, if present \
-b. Exports \
-c. The file’s implementation
-4. **Formatting** \
-a. Braces \
-b. Block indentation: +2 spaces \
-c. Statements \
-d. Column limit: 80 \
-e. Line-wrapping \
-f. Whitespace \
-g. Grouping parentheses: recommended \
-h. Comments
-5. **Language features** \
-a. Local variable declarations \
-b. Array literals \
-c. Object literals \
-d. Classes \
-e. Functions \
-f. String literals \
-g. Number literals \
-h. Control structures \
-i. this \
-j. Equality Checks \
-l. Disallowed features
-6. **Naming** \
-a. Rules common to all identifiers \
-b. Rules by identifier type \
-c. Camel case: defined
-7. **Documentation**
-8. **Policies** \
-a. Issues unspecified by Google Style: Be Consistent! \
-b. Compiler warnings \
-c. Deprecation \
-d. Code not in Google Style \
-e. Local style rules \
-f. Generated code: mostly exempt
-9. **Appendices**
-a. Commonly misunderstood style rules \
-b. Style-related tools \
-c. Exceptions for legacy platforms
+1. [**Introduction**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#1-introduction) \
+  a. [Terminology notes](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#terminology-notes) \
+  b. [Guide notes](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#guide-notes)
+2. [**Source File Basics**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#2-source-file-basics) \
+  a. [File Name](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#file-name)
+3. [**Source File Structure**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#3-source-file-structure) \
+  a. [License or Copyright Information](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#license-or-copyright-information) \
+  b. [Exports](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#exports) \
+  c. [File Implementation](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#file-implementation)
+4. [**Formatting**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#4-formatting) \
+  a. [Braces](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#braces) \
+  b. [Block Indentation](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#block-indentation) \
+  c. [Statements](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#statements) \
+  d. [Column Limit](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#column-limit) \
+  e. [Line Wrapping](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#line-wrapping) \
+  f. [Whitespace](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#whitespace) \
+  g. [Grouping Parentheses](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#grouping-parenthesis) \
+  h. [Comments](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#comments)
+5. [**Language Features**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#5-language-features) \
+  a. [Variable Declaration](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#variable-declaration) \
+  b. [Array Literals](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#array-literals) \
+  c. [Object Literals](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#object-literals) \
+  d. [Classes](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#classes) \
+  e. [Functions](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#functions) \
+  f. [String Literals](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#string-literals) \
+  g. [Number Literals](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#number-literals) \
+  h. [Control Structures](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#control-structures) \
+  i. [this](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#this) \
+  j. [Equality Checks](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#equality-checks) \
+  k. [Disallowed Features](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#disallowed-features)
+6. [**Naming**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#6-naming) \
+  a. [Common Rules](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#common-rules) \
+  b. [By Identifier Type](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#by-identifier-type) \
+  c. [Camel Case](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#camel-case)
+7. [**Documentation**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#7-documentation) \
+  a. [Commenting](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#commenting) \
+  b. [JSDoc](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#jsdoc) \
+  c. [Wiki Pages](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#wiki-pages)
+8. [**Policies**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#8-policies) \
+  a. [Unspecified Issues](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#unspecified-issues) \
+  b. [Compiler Warnings](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#compiler-warnings) \
+  c. [Deprecation](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#deprecation) \
+  d. [Other Coding Languages](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#other-coding-languages) \
+  e. [Local Style Rules](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#local-style-rules) \
+  f. [Generated Code](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#generated-code)
+9. [**Appendices**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#9-appendices) \
+  a. [Commonly Misunderstood Rules](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#commonly-misunderstood-rules) \
+  b. [Style Related Tools](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#style-related-tools) \
+  c. [Exceptions](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#exceptions)
 
-## Introduction
-### Terminology notes
-### Guide notes
+## 1. Introduction
+### Terminology
+### Guide Notes
 
-## Source file basics
-### File name
+## 2. Source File Basics
+### File Name
 
-## Source file structure
-### License or copyright information, if present
+## 3. Source File Structure
+### License or Copyright Information
 ### Exports 
-### The file’s implementation
+### File Implementation
 
-## Formatting
+## 4. Formatting
 ### Braces
-### Block indentation: +2 spaces
+### Block Indentation
 ### Statements
-### Column limit: 80
-### Line-wrapping
+### Column Limit
+### Line Wrapping
 ### Whitespace
-### Grouping parentheses: recommended
+### Grouping Parentheses
 ### Comments
 
-## Language features
-### Local variable declarations
-### Array literals
-### Object literals
+## 5. Language Features
+### Variable Declaration
+### Array Literals
+### Object Literals
 ### Classes
 ### Functions
-### String literals
-### Number literals
-### Control structures
+### String Literals
+### Number Literals
+### Control Structures
 ### this
 ### Equality Checks
-### Disallowed features
+### Disallowed Features
 
-## Naming
-### Rules common to all identifiers
-### Rules by identifier type
-### Camel case: defined
+## 6. Naming
+### Common Rules
+### By Identifier Type
+### Camel Case
 
-## Documentation
+## 7. Documentation
+### Commenting
+### JSDocs
+### Wiki Pages
 
-## Policies
-### Issues unspecified by Google Style: Be Consistent!
-### Compiler warnings
+## 8. Policies
+### Unspecified Issues
+### Compiler Warnings
 ### Deprecation
-### Code not in Google Style
-### Local style rules
-### Generated code: mostly exempt
+### Other Languages
+### Local Style Rules
+### Generated Code
 
-## Appendices
-### Commonly misunderstood style rules
-### Style-related tools
-### Exceptions for legacy platforms
+## 9. Appendices
+### Commonly Misunderstood Rules
+### Style Related Tools
+### Exceptions
