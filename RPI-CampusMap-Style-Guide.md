@@ -1,4 +1,3 @@
-# RPI CampusMap Style Guide
 Please refer to this guide while contributing to the project, in order to maintain a consistent and manageable codebase. Much of this guide will be similar to the Google JavaScript Style Guide, with slight differences. Adhering to these guidelines will also speed up the Pull Request process, as it will allow code reviewers to focus on code logic and accuracy instead of convention and style. Thank you!
 
 ## Table of Contents 
