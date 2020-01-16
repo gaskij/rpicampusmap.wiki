@@ -2,8 +2,8 @@ Please refer to this guide while contributing to the project, in order to mainta
 
 ## Table of Contents 
 1. [**Introduction**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#1-introduction) \
-  a. [Terminology notes](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#terminology-notes) \
-  b. [Guide notes](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#guide-notes)
+  a. [Terminology](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#terminology-notes) \
+  b. [Guide Notes](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#guide-notes)
 2. [**Source File Basics**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#2-source-file-basics) \
   a. [File Name](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#file-name)
 3. [**Source File Structure**](https://github.com/gaskij/rpicampusmap/wiki/RPI-CampusMap-Style-Guide#3-source-file-structure) \
